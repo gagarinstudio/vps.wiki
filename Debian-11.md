@@ -6,6 +6,7 @@
 diff -s /etc/localtime /usr/share/zoneinfo/`cat /etc/timezone`
 ```
 
+Чтобы увидеть или изменить часовой пояс, на который настроена ваша система Debian. Что делает эта команда? Она изменяет /etc/localtime.
 ```shell
 sudo dpkg-reconfigure tzdata
 ```
