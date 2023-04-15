@@ -1,1 +1,5 @@
-Welcome to the vps wiki!
+# Установка часового пояса
+
+```shell
+sudo dpkg-reconfigure tzdata
+```
