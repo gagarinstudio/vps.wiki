@@ -1,0 +1,14 @@
+Откройте файл **php.ini**:
+```shell
+sudo nano /etc/php/7.3/fpm/php.ini
+```
+
+
+Найдите директивы и внесите изменения
+```
+post_max_size = 64M
+memory_limit = 256M
+max_execution_time = 300
+upload_max_filesize = 32M 
+date.timezone = America/Chicago //optional
+```
